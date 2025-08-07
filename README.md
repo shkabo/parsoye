@@ -12,6 +12,24 @@ A web-based tool for monitoring, searching, and analyzing log files in real time
 - **Statistics dashboard:** See total entries, distinct messages, and files monitored.
 - **Modern web UI:** User-friendly interface for searching and browsing logs.
 
+## Installation
+
+1. **Clone the repository:**
+    ```sh
+    git clone https://github.com/shkabo/parsoye.git
+    cd parsoye
+    ```
+
+2. **Install dependencies:**
+    ```sh
+    go mod tidy
+    ```
+
+3. **Build the project (optional):**
+    ```sh
+    go build -o parsoye
+    ```
+
 ## Usage
 
 ### Run the Server
